@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
-	github.com/digineo/go-ping v1.3.0
+	github.com/digineo/go-ping v1.4.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/sirupsen/logrus v1.10.2
 	golang.org/x/sys v0.50.0
