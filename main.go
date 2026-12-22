@@ -28,7 +28,7 @@ import (
 )
 
 const (
-	version   string = "1.3.1"
+	version   string = "1.3.3"
 	indexHTML        = `<!doctype html>
 <html>
 <head>
