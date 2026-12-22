@@ -104,7 +104,7 @@ $ curl http://localhost:9427/metrics
 
 ### Running as non-root user
 
-On Linux systems `CAP_NET_RAW` is required to run `ping_exporter` as unpriviliged user.
+On Linux systems `CAP_NET_RAW` is required to run `ping_exporter` as unprivileged user.
 
 ```console
 # setcap cap_net_raw+ep /path/to/ping_exporter
