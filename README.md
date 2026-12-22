@@ -280,7 +280,7 @@ MIT License, Copyright (c) 2018
 Philip Berndroth [pberndro](https://twitter.com/pberndro)
 Daniel Czerwonk [dan_nrw](https://twitter.com/dan_nrw)
 
-[Node selector]: https://kubernetes.io/docs/user-guide/node-selection/
+[Node selector]: https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/
 [Ingress]: https://kubernetes.io/docs/concepts/services-networking/ingress/
 [Tolerations]: https://kubernetes.io/docs/concepts/configuration/taint-and-toleration/
 [Affinity]: https://kubernetes.io/docs/concepts/configuration/assign-pod-node/
