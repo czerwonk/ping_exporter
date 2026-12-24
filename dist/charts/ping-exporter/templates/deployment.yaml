@@ -52,6 +52,9 @@ spec:
           command: ["/app/ping_exporter"]
           args:  
             - "--config.path=/config/config.yml"
+            {{- if not (contains "--web.listen-address" (join " " .Values.args)) }}
+            - "--web.listen-address=:{{ .Values.service.port }}"
+            {{- end }}
             {{- range .Values.args }}
             - {{ . | quote -}}
             {{ end }}
